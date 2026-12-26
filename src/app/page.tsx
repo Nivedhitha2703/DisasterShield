@@ -230,7 +230,7 @@ export default async function LandingPage() {
 
           <div className="relative fade-up">
             <div className="relative overflow-hidden rounded-2xl border border-white/10 shadow-[0_40px_80px_-40px_rgba(0,0,0,0.8)]">
-              <Image src="/images/hero-flood.jpg" alt="Rescue boat navigating flooded streets" width={960} height={720} className="h-[320px] w-full object-cover sm:h-[380px]" priority />
+              <Image src="/images/hero-flood.png" alt="Rescue boat navigating flooded streets" width={960} height={720} className="h-[320px] w-full object-cover sm:h-[380px]" priority />
               <div className="absolute inset-0 bg-gradient-to-t from-navy via-navy/20 to-transparent" />
               <div className="absolute bottom-0 left-0 right-0 p-4">
                 <div className="flex items-center gap-2 text-[0.62rem] font-semibold uppercase tracking-[0.12em] text-white/70">
@@ -334,7 +334,7 @@ export default async function LandingPage() {
                       Role-based authentication, backend permission checks, audit logging and a complete incident lifecycle from SUBMITTED to RESOLVED — all backed by PostgreSQL.
                     </p>
                   </div>
-                  <Image src="/images/ops-center.jpg" alt="Emergency operations centre" width={320} height={180} className="h-24 w-40 rounded-lg border border-white/10 object-cover" />
+                  <Image src="/images/ops-center.png" alt="Emergency operations centre" width={320} height={180} className="h-24 w-40 rounded-lg border border-white/10 object-cover" />
                 </div>
               </div>
             </div>
@@ -638,3 +638,4 @@ function BoxesGlyph(props: { className?: string }) {
     </svg>
   );
 }
+
